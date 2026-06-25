@@ -1,0 +1,1 @@
+{"IOManager":{"InputFilePath":"prices.txt","OutputFilePath":"result_130.json"},"TaxRate":1.3,"InputPrices":[9.99,11.45,16.33,11],"TaxIncludedPrices":{"11.00":"25.30","11.45":"26.33","16.33":"37.56","9.99":"22.98"}}
