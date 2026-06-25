@@ -12,4 +12,4 @@ Complete GO
 10. Practice Project Price Calculator
 11. Concurrency - Running Tasks In Parallel Part 1
 12. Concurrency - Running Tasks In Parallel Part 2
-13. Course Project Build a REST API (incl. Authentication & SQL Database)
+13. Project Build a REST API (incl. Authentication & SQL Database)
